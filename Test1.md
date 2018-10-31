@@ -1,4 +1,4 @@
-## <details><summary>Section 1</summary>
+<details><summary><b>Section 1</b></summary>
 <p>
 
 This is the information on the lore.
@@ -6,5 +6,10 @@ This is the information on the lore.
 </p>
 </details>
 
-## Section 2
-This is the information for Section 2
+<details><summary><b>Section 2</b></summary>
+<p>
+
+This is the information on the lore.
+
+</p>
+</details>
